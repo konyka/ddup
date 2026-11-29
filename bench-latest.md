@@ -1,9 +1,9 @@
 # ddup vs Garnet vs Redis — loopback benchmark
 
-- date (UTC): 2026-11-22T12:11:29Z
-- runner: Linux runnervm0hi8g 7.0.0-1020-azure #21-Ubuntu SMP PREEMPT Tue Oct 27 22:34:38 UTC 2026 x86_64 GNU/Linux, CPUs: 4
+- date (UTC): 2026-11-29T12:42:16Z
+- runner: Linux runnervm3lb7s 7.0.0-1020-azure #21-Ubuntu SMP PREEMPT Tue Oct 27 22:34:38 UTC 2026 x86_64 GNU/Linux, CPUs: 4
 - ddup commit: 5c1e203
-- garnet commit: ef3c20d
+- garnet commit: ff769f8
 - Redis server v=8.0.5 sha=00000000:0 malloc=jemalloc-5.3.0 bits=64 build=d47fc40702b1fad8
 - client: redis-benchmark -t set|get -n 200000, median of 3; cells are SET / GET
 - ddup rows: st select (7771), st io_uring readiness (7775), st io_uring op repost (7776), st io_uring op multishot-recv (7777), mt --io-threads 4 (7774)
@@ -11,11 +11,11 @@
 | scenario | ddup-st | ddup-st-uring | ddup-st-uring-op | ddup-st-uring-ms | ddup-mt4 | garnet | redis |
 |----------|---------|---------------|------------------|------------------|----------|--------|-------|
 
-| c50 P16 d16 | 1020408.19 / 1142857.12 | 985221.69 / 1149425.38 | 0 / 0 | 0 / 0 | 402414.47 / 816326.50 | 424628.47 / 732600.75 | 865800.81 / 1025641.06 |
-| c500 P16 d16 | 445434.31 / 467289.72 | 437636.78 / 464037.12 | n/a | n/a | 257069.41 / 428265.53 | 892857.12 / 829875.50 | 862069.00 / 1015228.44 |
-| c500 P64 d16 | 569800.56 / 606060.56 | 571428.56 / 602409.69 | n/a | n/a | 274348.44 / 547945.19 | 2127659.75 / 2500000.00 | 1219512.12 / 1470588.12 |
-| c50 P16 d1024 | 769230.81 / 884955.75 | 793650.75 / 847457.62 | n/a | n/a | 318979.28 / 704225.31 | 865800.81 / 888888.94 | 775193.81 / 819672.12 |
+| c50 P16 d16 | 1250000.00 / 1226993.88 | 1156069.38 / 1129943.50 | 0 / 0 | 0 / 0 | 664451.81 / 1149425.38 | 591716.00 / 524934.38 | 1075268.75 / 1234567.88 |
+| c500 P16 d16 | 583090.38 / 617283.94 | 537634.38 / 588235.31 | n/a | n/a | 395256.94 / 573065.88 | 862069.00 / 900900.88 | 1104972.38 / 1190476.25 |
+| c500 P64 d16 | 925925.88 / 925925.88 | 881057.25 / 904977.38 | n/a | n/a | 442477.88 / 826446.31 | 2531645.50 / 2409638.75 | 1680672.25 / 2061855.62 |
+| c50 P16 d1024 | 1036269.44 / 913242.00 | 952381.00 / 896860.94 | n/a | n/a | 519480.53 / 1010101.00 | 900900.88 / 909090.94 | 1015228.44 / 947867.31 |
 
 mt4 mid-run restarts (wedge mitigation): 0
 
-internal consistency (ddup-bench on ddup-st): SET 729927.01 req/s, GET 865800.87 req/s
+internal consistency (ddup-bench on ddup-st): SET 1092896.17 req/s, GET 1298701.30 req/s
