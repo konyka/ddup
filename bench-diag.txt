@@ -1,153 +1,128 @@
-=== n/a diag port 7776 (09:48:43) ==
-redis      11043  0.1  0.0 119324 14604 ?        Ssl  09:40   0:00 /usr/bin/redis-server 127.0.0.1:6379
-runner     11361  0.5  0.1 189860 26304 ?        S    09:41   0:02 /home/runner/work/ddup/ddup/build/ddup-server --port 7771 --io select
-runner     11362  0.6  0.2 469144 44660 ?        Sl   09:41   0:02 /home/runner/work/ddup/ddup/build/ddup-server --port 7774 --io-threads 4
-runner     11363  0.5  0.1 190176 25068 ?        S    09:41   0:02 /home/runner/work/ddup/ddup/build/ddup-server --port 7775 --io iouring
-runner     11364 99.3  0.0  28964 15360 ?        R    09:41   7:17 /home/runner/work/ddup/ddup/build/ddup-server --port 7776 --io iouring-op
-runner     11365  0.2  0.1  45364 16380 ?        S    09:41   0:01 /home/runner/work/ddup/ddup/build/ddup-server --port 7777 --io iouring-op
-runner     11366  0.2  0.0 121888 14596 ?        Sl   09:41   0:01 redis-server *:7773
-runner     11367  0.9  0.7 275053120 118180 ?    Sl   09:41   0:03 dotnet /home/runner/work/_temp/garnet-out/GarnetServer.dll --bind 127.0.0.1 --port 7772
-  11364 R    00:07:17 -
+=== n/a diag port 7776 (10:38:39) ==
+redis      10956  0.2  0.0 119324 14456 ?        Ssl  10:37   0:00 /usr/bin/redis-server 127.0.0.1:6379
+runner     11276 25.0  0.0  41432 15484 ?        S    10:38   0:00 /home/runner/work/ddup/ddup/build/ddup-server --port 7771 --io select
+runner     11277  2.0  0.2 469144 42220 ?        Sl   10:38   0:00 /home/runner/work/ddup/ddup/build/ddup-server --port 7774 --io-threads 4
+runner     11278 25.5  0.0  41724 15504 ?        S    10:38   0:00 /home/runner/work/ddup/ddup/build/ddup-server --port 7775 --io iouring
+runner     11279  1.0  0.0  28964 15356 ?        S    10:38   0:00 /home/runner/work/ddup/ddup/build/ddup-server --port 7776 --io iouring-op
+runner     11280  0.6  0.1  45360 16408 ?        S    10:38   0:00 /home/runner/work/ddup/ddup/build/ddup-server --port 7777 --io iouring-op
+runner     11281  0.6  0.0 121888 14724 ?        Sl   10:38   0:00 redis-server *:7773
+runner     11282 14.2  0.5 274463284 85852 ?     Sl   10:38   0:00 dotnet /home/runner/work/_temp/garnet-out/GarnetServer.dll --bind 127.0.0.1 --port 7772
+  11279 S    00:00:00 io_cqring_wait
 FDSize:	256
 VmSize:	   28964 kB
-VmRSS:	   15360 kB
-open fds: 59
-fds during hanging ping: 59
-CLOSE-WAIT 1      0                  127.0.0.1:7776               127.0.0.1:53428 users:(("ddup-server",pid=11364,fd=9))     
-CLOSE-WAIT 1      0                  127.0.0.1:7776               127.0.0.1:53554 users:(("ddup-server",pid=11364,fd=25))    
-CLOSE-WAIT 1      0                  127.0.0.1:7776               127.0.0.1:53390 users:(("ddup-server",pid=11364,fd=6))     
-CLOSE-WAIT 1      0                  127.0.0.1:7776               127.0.0.1:53456 users:(("ddup-server",pid=11364,fd=13))    
-CLOSE-WAIT 1      0                  127.0.0.1:7776               127.0.0.1:53774 users:(("ddup-server",pid=11364,fd=46))    
-INFO failed
+VmRSS:	   15356 kB
+open fds: 8
+fds during hanging ping: 8
+used_memory:68
+dbsize:1
+io_loops:2133
+io_events:2970
+io_reads:1484
+io_writes:1359
+io_bytes_read:814864
+io_bytes_written:140569
 [Thread debugging using libthread_db enabled]
 Using host libthread_db library "/usr/lib/x86_64-linux-gnu/libthread_db.so.1".
-0x0000560c26dd3ab0 in server_run_once ()
+0x00007f3273b3cb2d in syscall () from /usr/lib/x86_64-linux-gnu/libc.so.6
 
-Thread 1 (Thread 0x7fb607c86740 (LWP 11364) "ddup-server"):
-#0  0x0000560c26dd3ab0 in server_run_once ()
-#1  0x0000560c26da78a6 in main ()
-[Inferior 1 (process 11364) detached]
-ping FAILED
-=== n/a diag port 7776 (09:53:28) ==
-redis      11043  0.1  0.0 119324 14604 ?        Ssl  09:40   0:00 /usr/bin/redis-server 127.0.0.1:6379
-runner     11361  0.5  0.1 189860 28972 ?        S    09:41   0:04 /home/runner/work/ddup/ddup/build/ddup-server --port 7771 --io select
-runner     11362  0.9  0.3 469144 55752 ?        Sl   09:41   0:07 /home/runner/work/ddup/ddup/build/ddup-server --port 7774 --io-threads 4
-runner     11363  0.5  0.1 190432 29716 ?        S    09:41   0:04 /home/runner/work/ddup/ddup/build/ddup-server --port 7775 --io iouring
-runner     11364 99.5  0.0  28964 15360 ?        R    09:41  12:02 /home/runner/work/ddup/ddup/build/ddup-server --port 7776 --io iouring-op
-runner     11365 36.7  0.1  78452 22984 ?        R    09:41   4:26 /home/runner/work/ddup/ddup/build/ddup-server --port 7777 --io iouring-op
-runner     11366  0.3  0.0 159264 14856 ?        Sl   09:41   0:02 redis-server *:7773
-runner     11367  0.7  2.1 275053116 353204 ?    Sl   09:41   0:05 dotnet /home/runner/work/_temp/garnet-out/GarnetServer.dll --bind 127.0.0.1 --port 7772
-  11364 R    00:12:02 -
+Thread 1 (Thread 0x7f327448e740 (LWP 11279) "ddup-server"):
+#0  0x00007f3273b3cb2d in syscall () from /usr/lib/x86_64-linux-gnu/libc.so.6
+#1  0x0000559d40725481 in server_run_once ()
+#2  0x0000559d406f88a6 in main ()
+[Inferior 1 (process 11279) detached]
+PONG
+ping OK
+=== n/a diag port 7777 (10:46:01) ==
+redis      10956  0.1  0.0 119324 14456 ?        Ssl  10:37   0:00 /usr/bin/redis-server 127.0.0.1:6379
+runner     11276  0.5  0.1 189860 26372 ?        S    10:38   0:02 /home/runner/work/ddup/ddup/build/ddup-server --port 7771 --io select
+runner     11277  0.6  0.2 469144 44516 ?        Sl   10:38   0:02 /home/runner/work/ddup/ddup/build/ddup-server --port 7774 --io-threads 4
+runner     11278  0.6  0.1 190176 25252 ?        S    10:38   0:02 /home/runner/work/ddup/ddup/build/ddup-server --port 7775 --io iouring
+runner     11279  0.4  0.1  63908 23948 ?        S    10:38   0:02 /home/runner/work/ddup/ddup/build/ddup-server --port 7776 --io iouring-op
+runner     11280 99.0  0.1  45360 16416 ?        R    10:38   7:21 /home/runner/work/ddup/ddup/build/ddup-server --port 7777 --io iouring-op
+runner     11281  0.3  0.0 121888 14624 ?        Sl   10:38   0:01 redis-server *:7773
+runner     11282  0.8  0.6 275053076 111972 ?    Sl   10:38   0:04 dotnet /home/runner/work/_temp/garnet-out/GarnetServer.dll --bind 127.0.0.1 --port 7772
+  11280 R    00:07:21 -
 FDSize:	256
-VmSize:	   28964 kB
-VmRSS:	   15360 kB
+VmSize:	   45360 kB
+VmRSS:	   16416 kB
 open fds: 59
 fds during hanging ping: 59
-CLOSE-WAIT 1      0                  127.0.0.1:7776               127.0.0.1:53428 users:(("ddup-server",pid=11364,fd=9))     
-CLOSE-WAIT 1      0                  127.0.0.1:7776               127.0.0.1:53554 users:(("ddup-server",pid=11364,fd=25))    
-CLOSE-WAIT 1      0                  127.0.0.1:7776               127.0.0.1:53390 users:(("ddup-server",pid=11364,fd=6))     
-CLOSE-WAIT 1      0                  127.0.0.1:7776               127.0.0.1:53456 users:(("ddup-server",pid=11364,fd=13))    
-CLOSE-WAIT 1      0                  127.0.0.1:7776               127.0.0.1:53774 users:(("ddup-server",pid=11364,fd=46))    
+CLOSE-WAIT 0      0                 127.0.0.1:7777               127.0.0.1:47220 users:(("ddup-server",pid=11280,fd=17))    
+CLOSE-WAIT 0      0                 127.0.0.1:7777               127.0.0.1:47538 users:(("ddup-server",pid=11280,fd=55))    
+CLOSE-WAIT 0      0                 127.0.0.1:7777               127.0.0.1:47528 users:(("ddup-server",pid=11280,fd=54))    
+CLOSE-WAIT 0      0                 127.0.0.1:7777               127.0.0.1:47212 users:(("ddup-server",pid=11280,fd=16))    
+CLOSE-WAIT 0      0                 127.0.0.1:7777               127.0.0.1:47420 users:(("ddup-server",pid=11280,fd=43))    
 INFO failed
 [Thread debugging using libthread_db enabled]
 Using host libthread_db library "/usr/lib/x86_64-linux-gnu/libthread_db.so.1".
-0x0000560c26dd3b0a in server_run_once ()
+0x000055d1f8445ab0 in server_run_once ()
 
-Thread 1 (Thread 0x7fb607c86740 (LWP 11364) "ddup-server"):
-#0  0x0000560c26dd3b0a in server_run_once ()
-#1  0x0000560c26da78a6 in main ()
-[Inferior 1 (process 11364) detached]
+Thread 1 (Thread 0x7fb795126740 (LWP 11280) "ddup-server"):
+#0  0x000055d1f8445ab0 in server_run_once ()
+#1  0x000055d1f84198a6 in main ()
+[Inferior 1 (process 11280) detached]
 ping FAILED
-=== n/a diag port 7777 (09:54:52) ==
-redis      11043  0.1  0.0 119324 14604 ?        Ssl  09:40   0:01 /usr/bin/redis-server 127.0.0.1:6379
-runner     11361  0.4  0.1 189860 28972 ?        S    09:41   0:04 /home/runner/work/ddup/ddup/build/ddup-server --port 7771 --io select
-runner     11362  0.8  0.3 469144 55752 ?        Sl   09:41   0:07 /home/runner/work/ddup/ddup/build/ddup-server --port 7774 --io-threads 4
-runner     11363  0.5  0.1 190432 29716 ?        S    09:41   0:04 /home/runner/work/ddup/ddup/build/ddup-server --port 7775 --io iouring
-runner     11364 99.5  0.0  28964 15360 ?        R    09:41  13:26 /home/runner/work/ddup/ddup/build/ddup-server --port 7776 --io iouring-op
-runner     11365 43.3  0.1  78452 22984 ?        R    09:41   5:51 /home/runner/work/ddup/ddup/build/ddup-server --port 7777 --io iouring-op
-runner     11366  0.3  0.0 159264 14856 ?        Sl   09:41   0:02 redis-server *:7773
-runner     11367  0.6  2.1 275053116 353204 ?    Sl   09:41   0:05 dotnet /home/runner/work/_temp/garnet-out/GarnetServer.dll --bind 127.0.0.1 --port 7772
-  11365 R    00:05:51 -
-FDSize:	512
-VmSize:	   78452 kB
-VmRSS:	   22984 kB
-open fds: 296
-fds during hanging ping: 296
-CLOSE-WAIT 1      0                  127.0.0.1:7777               127.0.0.1:44364 users:(("ddup-server",pid=11365,fd=176))   
-CLOSE-WAIT 577    0                  127.0.0.1:7777               127.0.0.1:46016                                            
-CLOSE-WAIT 1      0                  127.0.0.1:7777               127.0.0.1:43754 users:(("ddup-server",pid=11365,fd=109))   
-CLOSE-WAIT 1      0                  127.0.0.1:7777               127.0.0.1:43622 users:(("ddup-server",pid=11365,fd=97))    
-CLOSE-WAIT 1      0                  127.0.0.1:7777               127.0.0.1:43968 users:(("ddup-server",pid=11365,fd=131))   
-INFO failed
-[Thread debugging using libthread_db enabled]
-Using host libthread_db library "/usr/lib/x86_64-linux-gnu/libthread_db.so.1".
-0x0000563f1e0fb2c3 in server_process_blocked ()
-
-Thread 1 (Thread 0x7f5b3928b740 (LWP 11365) "ddup-server"):
-#0  0x0000563f1e0fb2c3 in server_process_blocked ()
-#1  0x0000563f1e0fbe6d in server_run_once ()
-#2  0x0000563f1e0cf8a6 in main ()
-[Inferior 1 (process 11365) detached]
-ping FAILED
-=== n/a diag port 7776 (09:56:29) ==
-redis      11043  0.1  0.0 119324 14604 ?        Ssl  09:40   0:01 /usr/bin/redis-server 127.0.0.1:6379
-runner     11361  0.5  0.1 189860 30028 ?        S    09:41   0:05 /home/runner/work/ddup/ddup/build/ddup-server --port 7771 --io select
-runner     11362  1.2  0.3 469144 60544 ?        Sl   09:41   0:11 /home/runner/work/ddup/ddup/build/ddup-server --port 7774 --io-threads 4
-runner     11363  0.5  0.1 190432 30976 ?        S    09:41   0:05 /home/runner/work/ddup/ddup/build/ddup-server --port 7775 --io iouring
-runner     11364 99.6  0.0  28964 15360 ?        R    09:41  15:03 /home/runner/work/ddup/ddup/build/ddup-server --port 7776 --io iouring-op
-runner     11365 49.3  0.1  78452 22984 ?        R    09:41   7:27 /home/runner/work/ddup/ddup/build/ddup-server --port 7777 --io iouring-op
-runner     11366  0.3  0.0 169504 14864 ?        Sl   09:41   0:03 redis-server *:7773
-runner     11367  0.6  2.3 275315256 383680 ?    Sl   09:41   0:06 dotnet /home/runner/work/_temp/garnet-out/GarnetServer.dll --bind 127.0.0.1 --port 7772
-  11364 R    00:15:03 -
+=== n/a diag port 7777 (10:47:46) ==
+redis      10956  0.1  0.0 119324 14456 ?        Ssl  10:37   0:01 /usr/bin/redis-server 127.0.0.1:6379
+runner     11276  0.6  0.1 189860 29036 ?        S    10:38   0:03 /home/runner/work/ddup/ddup/build/ddup-server --port 7771 --io select
+runner     11277  1.1  0.3 469144 55812 ?        Sl   10:38   0:06 /home/runner/work/ddup/ddup/build/ddup-server --port 7774 --io-threads 4
+runner     11278  0.7  0.1 190432 29516 ?        S    10:38   0:03 /home/runner/work/ddup/ddup/build/ddup-server --port 7775 --io iouring
+runner     11279  0.6  0.1  63908 25152 ?        S    10:38   0:03 /home/runner/work/ddup/ddup/build/ddup-server --port 7776 --io iouring-op
+runner     11280 99.1  0.1  45360 16416 ?        R    10:38   9:05 /home/runner/work/ddup/ddup/build/ddup-server --port 7777 --io iouring-op
+runner     11281  0.4  0.0 143904 14844 ?        Sl   10:38   0:02 redis-server *:7773
+runner     11282  1.0  2.0 275053072 330296 ?    Sl   10:38   0:05 dotnet /home/runner/work/_temp/garnet-out/GarnetServer.dll --bind 127.0.0.1 --port 7772
+  11280 R    00:09:05 -
 FDSize:	256
-VmSize:	   28964 kB
-VmRSS:	   15360 kB
+VmSize:	   45360 kB
+VmRSS:	   16416 kB
 open fds: 59
 fds during hanging ping: 59
-CLOSE-WAIT 1      0                  127.0.0.1:7776               127.0.0.1:53428 users:(("ddup-server",pid=11364,fd=9))     
-CLOSE-WAIT 1      0                  127.0.0.1:7776               127.0.0.1:53554 users:(("ddup-server",pid=11364,fd=25))    
-CLOSE-WAIT 78     0                  127.0.0.1:7776               127.0.0.1:46662                                            
-CLOSE-WAIT 1      0                  127.0.0.1:7776               127.0.0.1:53390 users:(("ddup-server",pid=11364,fd=6))     
-CLOSE-WAIT 1      0                  127.0.0.1:7776               127.0.0.1:53456 users:(("ddup-server",pid=11364,fd=13))    
+CLOSE-WAIT 0      0                 127.0.0.1:7777               127.0.0.1:47220 users:(("ddup-server",pid=11280,fd=17))    
+CLOSE-WAIT 0      0                 127.0.0.1:7777               127.0.0.1:47538 users:(("ddup-server",pid=11280,fd=55))    
+CLOSE-WAIT 0      0                 127.0.0.1:7777               127.0.0.1:47528 users:(("ddup-server",pid=11280,fd=54))    
+CLOSE-WAIT 0      0                 127.0.0.1:7777               127.0.0.1:47212 users:(("ddup-server",pid=11280,fd=16))    
+CLOSE-WAIT 0      0                 127.0.0.1:7777               127.0.0.1:47420 users:(("ddup-server",pid=11280,fd=43))    
 INFO failed
 [Thread debugging using libthread_db enabled]
 Using host libthread_db library "/usr/lib/x86_64-linux-gnu/libthread_db.so.1".
-0x0000560c26dd3408 in server_process_blocked ()
+0x00007fb795a24a09 in ?? ()
 
-Thread 1 (Thread 0x7fb607c86740 (LWP 11364) "ddup-server"):
-#0  0x0000560c26dd3408 in server_process_blocked ()
-#1  0x0000560c26dd3a55 in server_run_once ()
-#2  0x0000560c26da78a6 in main ()
-[Inferior 1 (process 11364) detached]
+Thread 1 (Thread 0x7fb795126740 (LWP 11280) "ddup-server"):
+#0  0x00007fb795a24a09 in ?? ()
+#1  0x00007fb794ef7c5d in clock_gettime () from /usr/lib/x86_64-linux-gnu/libc.so.6
+#2  0x000055d1f844525f in server_process_blocked ()
+#3  0x000055d1f8445a55 in server_run_once ()
+#4  0x000055d1f84198a6 in main ()
+[Inferior 1 (process 11280) detached]
 ping FAILED
-=== n/a diag port 7777 (09:57:54) ==
-redis      11043  0.1  0.0 119324 14604 ?        Ssl  09:40   0:01 /usr/bin/redis-server 127.0.0.1:6379
-runner     11361  0.5  0.1 189860 30028 ?        S    09:41   0:05 /home/runner/work/ddup/ddup/build/ddup-server --port 7771 --io select
-runner     11362  1.1  0.3 469144 60544 ?        Sl   09:41   0:11 /home/runner/work/ddup/ddup/build/ddup-server --port 7774 --io-threads 4
-runner     11363  0.5  0.1 190432 30976 ?        S    09:41   0:05 /home/runner/work/ddup/ddup/build/ddup-server --port 7775 --io iouring
-runner     11364 99.6  0.0  28964 15360 ?        R    09:41  16:28 /home/runner/work/ddup/ddup/build/ddup-server --port 7776 --io iouring-op
-runner     11365 53.6  0.1  78452 22984 ?        R    09:41   8:52 /home/runner/work/ddup/ddup/build/ddup-server --port 7777 --io iouring-op
-runner     11366  0.3  0.0 169504 14864 ?        Sl   09:41   0:03 redis-server *:7773
-runner     11367  0.6  2.3 275315256 383712 ?    Sl   09:41   0:06 dotnet /home/runner/work/_temp/garnet-out/GarnetServer.dll --bind 127.0.0.1 --port 7772
-  11365 R    00:08:52 -
-FDSize:	512
-VmSize:	   78452 kB
-VmRSS:	   22984 kB
-open fds: 296
-fds during hanging ping: 296
-CLOSE-WAIT 1      0                  127.0.0.1:7777               127.0.0.1:44364 users:(("ddup-server",pid=11365,fd=176))   
-CLOSE-WAIT 577    0                  127.0.0.1:7777               127.0.0.1:46016                                            
-CLOSE-WAIT 1      0                  127.0.0.1:7777               127.0.0.1:43754 users:(("ddup-server",pid=11365,fd=109))   
-CLOSE-WAIT 1      0                  127.0.0.1:7777               127.0.0.1:43622 users:(("ddup-server",pid=11365,fd=97))    
-CLOSE-WAIT 1      0                  127.0.0.1:7777               127.0.0.1:43968 users:(("ddup-server",pid=11365,fd=131))   
+=== n/a diag port 7777 (10:49:23) ==
+redis      10956  0.1  0.0 119324 14456 ?        Ssl  10:37   0:01 /usr/bin/redis-server 127.0.0.1:6379
+runner     11276  0.7  0.1 189860 30100 ?        S    10:38   0:04 /home/runner/work/ddup/ddup/build/ddup-server --port 7771 --io select
+runner     11277  1.4  0.3 469144 57416 ?        Sl   10:38   0:09 /home/runner/work/ddup/ddup/build/ddup-server --port 7774 --io-threads 4
+runner     11278  0.7  0.1 190432 30792 ?        S    10:38   0:04 /home/runner/work/ddup/ddup/build/ddup-server --port 7775 --io iouring
+runner     11279  0.8  0.1  63908 27092 ?        S    10:38   0:05 /home/runner/work/ddup/ddup/build/ddup-server --port 7776 --io iouring-op
+runner     11280 99.3  0.1  45360 16416 ?        R    10:38  10:42 /home/runner/work/ddup/ddup/build/ddup-server --port 7777 --io iouring-op
+runner     11281  0.4  0.0 151072 14868 ?        Sl   10:38   0:03 redis-server *:7773
+runner     11282  1.0  2.2 275053068 359884 ?    Sl   10:38   0:06 dotnet /home/runner/work/_temp/garnet-out/GarnetServer.dll --bind 127.0.0.1 --port 7772
+  11280 R    00:10:42 -
+FDSize:	256
+VmSize:	   45360 kB
+VmRSS:	   16416 kB
+open fds: 59
+fds during hanging ping: 59
+CLOSE-WAIT 0      0                 127.0.0.1:7777               127.0.0.1:47220 users:(("ddup-server",pid=11280,fd=17))    
+ESTAB      14     0                 127.0.0.1:7777               127.0.0.1:57870                                            
+CLOSE-WAIT 0      0                 127.0.0.1:7777               127.0.0.1:47538 users:(("ddup-server",pid=11280,fd=55))    
+CLOSE-WAIT 0      0                 127.0.0.1:7777               127.0.0.1:47528 users:(("ddup-server",pid=11280,fd=54))    
+CLOSE-WAIT 0      0                 127.0.0.1:7777               127.0.0.1:47212 users:(("ddup-server",pid=11280,fd=16))    
 INFO failed
 [Thread debugging using libthread_db enabled]
 Using host libthread_db library "/usr/lib/x86_64-linux-gnu/libthread_db.so.1".
-0x0000563f1e0fb51b in server_process_blocked ()
+0x000055d1f84452c3 in server_process_blocked ()
 
-Thread 1 (Thread 0x7f5b3928b740 (LWP 11365) "ddup-server"):
-#0  0x0000563f1e0fb51b in server_process_blocked ()
-#1  0x0000563f1e0fba55 in server_run_once ()
-#2  0x0000563f1e0cf8a6 in main ()
-[Inferior 1 (process 11365) detached]
+Thread 1 (Thread 0x7fb795126740 (LWP 11280) "ddup-server"):
+#0  0x000055d1f84452c3 in server_process_blocked ()
+#1  0x000055d1f8445a55 in server_run_once ()
+#2  0x000055d1f84198a6 in main ()
+[Inferior 1 (process 11280) detached]
 ping FAILED
